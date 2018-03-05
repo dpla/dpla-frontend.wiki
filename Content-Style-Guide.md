@@ -67,14 +67,20 @@ Schedule tables should have `class="schedule"` applied to them and follow the pa
 ### Basic Lists
 
 Lists are *not* indented, as can be seen in the secondary navigation (the bullet is left from the edge of the text):
+
 <img width="319" alt="image" src="https://user-images.githubusercontent.com/133020/36873661-1f022b58-1d77-11e8-99de-d9511fe4d1b8.png">
 
 Nested lists *are* indented relative to their parent:
+
 <img width="319" alt="image" src="https://user-images.githubusercontent.com/133020/36874912-c57f7144-1d7b-11e8-9b7e-7d3f496447cb.png">
 
 This happens automatically throughout the websites. An example of nested lists can be seen in [this page](http://pro.dp.la/education/national-history-day).
 
-### Grid-like Lists
+### Lists of lists
+
+There are two kinds of lists of lists: grid-like and columnar. The grid-like list will read, for sighted users, from left to right, top to bottom, while the columnar list will read top to bottom, left to right, in three columns. In most cases the columnar list will be more “compact” but, if they are very long, will require sighted users more scrolling up and down.
+
+#### Grid-like Lists
 
 When producing very long and nested lists (as in [this page](https://pro.dp.la/community-reps/meet-the-reps)) it may be a good idea to use a grid-like list. To do so just add `class="grid"` to the main `ul`:
 
@@ -110,6 +116,12 @@ When producing very long and nested lists (as in [this page](https://pro.dp.la/c
 Grid-like lists will look something like this:
 
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/133020/36917460-e21917f2-1e24-11e8-907a-4b17570fd616.png">
+
+#### Columnar Lists
+
+The markup for these lists is exactly the same as for [grid-like lists](#grid-like-lists) but with `class="column"` instead and will look something like this:
+
+<img width="614" alt="image" src="https://user-images.githubusercontent.com/133020/36998227-2dacec22-208a-11e8-8129-f723e37d822d.png">
 
 ### Collapsed Lists
 Collapsed lists can be used when lists are very long and more generic (e.g.: lists of names as in [this page](https://pro.dp.la/community-reps/meet-the-reps)). To do so just add `class="collapsed"` to the main `ul`:
