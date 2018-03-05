@@ -11,7 +11,7 @@ _This is a placeholder for a content markup guide_
 * [Lists](#lists)
 
 ## Text and General
-- **Avoid using `style=` to apply custom formatting.** Sometimes text comes formatted this way from other sources. WordPress can help you clean it up by toggling the toolbar while in “Visual“ mode (this icon: <img width="22" alt="image" src="https://user-images.githubusercontent.com/133020/36922267-46885742-1e35-11e8-877f-ecd1aa63dc5f.png">) and clicking “Clear formatting” (this icon: <img width="18" alt="image" src="https://user-images.githubusercontent.com/133020/36922424-c6adfca6-1e35-11e8-8911-d8e2a6416dc8.png">). You can tell when there is custom formatting when the text changes color or size in a non-semantic way.
+- **Avoid using `style=` to apply custom formatting.** Sometimes text comes formatted this way from other sources. WordPress can help you clean it up by toggling the toolbar while in “Visual“ mode (this icon: <img width="22" alt="image" src="https://user-images.githubusercontent.com/133020/36922267-46885742-1e35-11e8-877f-ecd1aa63dc5f.png">) and clicking “Clear formatting” (this icon: <img width="18" alt="image" src="https://user-images.githubusercontent.com/133020/36922424-c6adfca6-1e35-11e8-8911-d8e2a6416dc8.png">). You can tell when there is custom formatting when the text changes font, color, or size in a non-semantic way.
 - Avoid centering text.
 - Avoid altering text size by means other than applying header hierarchy (e.g.: header 2, 3, 4, and so on).
 - Headers should start with level 2 because level 1 is applied by the website automatically.
