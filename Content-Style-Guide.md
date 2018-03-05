@@ -5,6 +5,7 @@ _This is a placeholder for a content markup guide_
 ## Table of Contents
 
 * [Text and General](#text-and-general)
+* [Button Link](#button-link)
 * [Images](#images)
 * [Blockquotes / Quotations](#blockquotes--quotations)
 * [Tables](#tables)
@@ -17,6 +18,18 @@ _This is a placeholder for a content markup guide_
 - Headers should start with level 2 because level 1 is applied by the website automatically.
 - Use `strong` for bold, and `em` for italics because they are semantic (avoid the `b` and `i` tags because they are not semantic).
 - Use paragraphs (by tapping <kbd>ENTER</kbd> while in WordPress's “Visual” mode) semantically, not for layout (e.g.: add space between two blocks of text). Use _hard line breaks_ (by tapping <kbd>SHIFT</kbd> + <kbd>ENTER</kbd> while in WordPress's “Visual” mode) to separate blocks of text when necessary. See also: https://practicaltypography.com/hard-line-breaks.html
+
+## Button Link
+
+If you need to call out a specific link within a page, make sure it is in its own line and apply a `class="btn"` to the `a` link tag:
+
+```html
+<a class="btn" href="//link/to/resource">View the Exhibition</a>
+```
+
+Button links will look something like this:
+
+<img width="304" alt="image" src="https://user-images.githubusercontent.com/133020/37001078-5f1983fc-2093-11e8-9add-89a233f89bf2.png">
 
 ## Images
 - When adding images by URL, make sure to **use `https://` prefixes** because `http://` prefixes will be blocked by some browsers (showing no image). To avoid this issue altogether, it is best to use `//url/to/image.jpg` (without either `http:` or `https:`) since the browser will default to using `https`.
