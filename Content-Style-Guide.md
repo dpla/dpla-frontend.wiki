@@ -87,7 +87,7 @@ Nested lists *are* indented relative to their parent:
 
 <img width="319" alt="image" src="https://user-images.githubusercontent.com/133020/36874912-c57f7144-1d7b-11e8-9b7e-7d3f496447cb.png">
 
-This happens automatically throughout the websites. An example of nested lists can be seen in [this page](http://pro.dp.la/education/national-history-day).
+This happens automatically throughout the websites. An example of nested lists can be seen in [this page](https://pro.dp.la/education/national-history-day).
 
 ### Lists of lists
 
