@@ -75,6 +75,18 @@ Schedule tables should have `class="schedule"` applied to them and follow the pa
 </table>
 ```
 
+### Locations in schedules
+
+When indicating locations in schedules, wrap the location text with a `span` of class `location` like so:
+
+```html
+<span class="location">Location: Exhibition Hall, 8th Floor</span>
+```
+
+Locations will look something like this:
+
+<img width="276" alt="image" src="https://user-images.githubusercontent.com/133020/37294568-72c6db08-25ec-11e8-8fd5-588fd4107a69.png">
+
 ## Lists
 
 ### Basic Lists
